@@ -9,7 +9,7 @@ function calcular() {
   let comprimento = Number(document.getElementById("comprimento").value);
   let largura = Number(document.getElementById("largura").value);
   
-  // CHAMADA DA FUNÇÃO E ARAMZENMENTO DO RESULTADO //
+  // CHAMADA DA FUNÇÃO E ARMAZENAMENTO DO RESULTADO //
   let area = calcularAreaRetangulo(comprimento, largura);
   
 
